@@ -547,3 +547,112 @@ body,
     width: 220px !important;
     min-width: 220px !important;
 }
+/* =====================================
+   ÍNDICE LATERAL DERECHO
+===================================== */
+
+@media screen and (min-width: 76.25em) {
+
+  .md-sidebar--secondary {
+    width: 16rem;
+  }
+
+  .md-sidebar--secondary .md-nav {
+    font-size: 0.75rem;
+  }
+
+  .md-sidebar--secondary .md-nav__link {
+    line-height: 1.45;
+    padding-top: 0.35rem;
+    padding-bottom: 0.35rem;
+    overflow-wrap: normal;
+    word-break: normal;
+  }
+
+  .md-sidebar--secondary .md-nav__title {
+    font-size: 0.8rem;
+    font-weight: 600;
+  }
+
+  .md-sidebar--secondary .md-nav__link--active {
+    color: #c084fc;
+    font-weight: 600;
+  }
+}
+
+
+/* =========================================
+   REDISEÑO DEL ÍNDICE DERECHO
+========================================= */
+
+@media screen and (min-width: 76.25em) {
+
+  .md-main__inner {
+    grid-template-columns: minmax(0, 1fr) 15rem;
+  }
+
+  .md-sidebar--secondary {
+    width: 15rem;
+    padding-left: 1rem;
+  }
+
+  .md-sidebar--secondary .md-sidebar__scrollwrap {
+    border-left: 1px solid rgba(192, 132, 252, 0.15);
+    padding-left: 1rem;
+  }
+
+  .md-sidebar--secondary .md-nav {
+    font-size: 0.72rem;
+  }
+
+  .md-sidebar--secondary .md-nav__list {
+    padding: 0;
+  }
+
+  .md-sidebar--secondary .md-nav__item {
+    margin: 0.12rem 0;
+  }
+
+  .md-sidebar--secondary .md-nav__link {
+    padding: 0.4rem 0.55rem;
+    border-radius: 6px;
+    line-height: 1.4;
+    transition: background 0.2s ease, color 0.2s ease;
+  }
+
+  .md-sidebar--secondary .md-nav__link:hover {
+    background: rgba(192, 132, 252, 0.09);
+    color: #d8b4fe;
+  }
+
+  .md-sidebar--secondary .md-nav__link--active {
+    background: rgba(168, 85, 247, 0.13);
+    color: #c084fc;
+    font-weight: 600;
+    border-left: 2px solid #c084fc;
+  }
+}
+
+
+/* Corrección del índice de navegación */
+
+@media screen and (min-width: 76.25em) {
+  .md-sidebar--secondary {
+    width: 12.1rem !important;
+    min-width: 12.1rem !important;
+  }
+
+  .md-sidebar--secondary .md-sidebar__scrollwrap {
+    padding-left: 0 !important;
+    border-left: 0 !important;
+  }
+
+  .md-sidebar--secondary .md-nav__link {
+    padding: 0.3rem 0.4rem !important;
+    line-height: 1.5 !important;
+    overflow-wrap: break-word !important;
+    word-break: normal !important;
+    text-overflow: clip !important;
+  }
+}
+

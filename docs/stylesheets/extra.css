@@ -656,3 +656,79 @@ body,
   }
 }
 
+
+/* =========================================
+   DOCUMENTACIÓN: DISEÑO LIMPIO
+========================================= */
+
+/* Ocultar índice de contenidos derecho */
+.md-sidebar--secondary {
+    display: none !important;
+}
+
+/* Aprovechar el espacio disponible */
+@media screen and (min-width: 60em) {
+    .md-content {
+        max-width: 100% !important;
+    }
+
+    .md-content__inner {
+        max-width: 1050px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+/* Jerarquía de títulos */
+.md-content h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+}
+
+.md-content h2 {
+    font-size: 1.45rem;
+    font-weight: 650;
+    margin-top: 2.8rem;
+    margin-bottom: 1.2rem;
+    padding-bottom: 0.65rem;
+    border-bottom: 1px solid rgba(173, 131, 204, 0.20);
+}
+
+.md-content h3 {
+    font-size: 1.12rem;
+    font-weight: 600;
+    margin-top: 2rem;
+    margin-bottom: 0.8rem;
+}
+
+/* Lectura y separación */
+.md-content p {
+    line-height: 1.8;
+    margin-bottom: 1.1rem;
+}
+
+.md-content li {
+    line-height: 1.75;
+    margin-bottom: 0.35rem;
+}
+
+/* Fórmulas matemáticas */
+.md-content .arithmatex {
+    overflow-x: auto;
+    max-width: 100%;
+}
+
+.md-content .arithmatex[display="true"] {
+    display: block;
+    margin: 1.8rem auto;
+    padding: 1rem;
+    text-align: center;
+}
+
+/* Tablas */
+.md-content table {
+    width: 100%;
+    margin: 1.5rem 0;
+}
+
