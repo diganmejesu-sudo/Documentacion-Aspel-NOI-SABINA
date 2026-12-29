@@ -1,13 +1,22 @@
+
 window.MathJax = {
   tex: {
-    inlineMath: [['\\(', '\\)'], ['$', '$']],
-    displayMath: [['\\[', '\\]'], ['$$', '$$']],
+    inlineMath: [
+      ["\\(", "\\)"]
+    ],
+    displayMath: [
+      ["$$", "$$"],
+      ["\\[", "\\]"]
+    ],
     processEscapes: true,
     processEnvironments: true
   },
+
   options: {
-    skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+    ignoreHtmlClass: ".*|",
+    processHtmlClass: "arithmatex"
   },
+
   startup: {
     typeset: false
   }
@@ -15,7 +24,7 @@ window.MathJax = {
 
 document$.subscribe(() => {
   MathJax.startup.promise.then(() => {
-    MathJax.typesetClear();
     return MathJax.typesetPromise();
   });
 });
+
