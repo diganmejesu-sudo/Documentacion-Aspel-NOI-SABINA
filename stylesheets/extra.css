@@ -1,0 +1,110 @@
+
+/* =================================
+   ASPel NOI - DISEÑO PERSONALIZADO
+================================= */
+
+:root {
+  --md-primary-fg-color: #7041a6;
+  --md-primary-fg-color--light: #9568c5;
+  --md-primary-fg-color--dark: #49256f;
+  --md-accent-fg-color: #c49aff;
+}
+
+/* Tipografía */
+body {
+  letter-spacing: 0.1px;
+}
+
+.md-typeset {
+  font-size: 0.76rem;
+  line-height: 1.8;
+}
+
+.md-typeset h1 {
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.md-typeset h2 {
+  font-weight: 650;
+  border-bottom: 1px solid var(--md-default-fg-color--lightest);
+  padding-bottom: 10px;
+}
+
+/* Navegación superior */
+.md-header {
+  box-shadow: 0 3px 15px #00000020;
+}
+
+.md-tabs {
+  box-shadow: none;
+}
+
+/* Menú lateral */
+.md-nav__link {
+  border-radius: 7px;
+  margin: 2px 0;
+  transition: background 0.2s ease;
+}
+
+.md-nav__link:hover {
+  background: #9568c51a;
+}
+
+/* Contenido */
+.md-content__inner {
+  max-width: 1100px;
+}
+
+.md-typeset table:not([class]) {
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--md-default-fg-color--lightest);
+}
+
+.md-typeset table:not([class]) th {
+  background: #7041a6;
+  color: white;
+}
+
+.md-typeset table:not([class]) td,
+.md-typeset table:not([class]) th {
+  padding: 12px 15px;
+}
+
+/* Fórmulas */
+.arithmatex {
+  overflow-x: auto;
+}
+
+.md-typeset .arithmatex {
+  margin: 1.5em 0;
+}
+
+/* Bloques informativos */
+.md-typeset .admonition {
+  border-radius: 10px;
+  box-shadow: 0 3px 12px #0000000a;
+}
+
+/* Código */
+.md-typeset pre {
+  border-radius: 10px;
+}
+
+/* Barra de búsqueda */
+.md-search__form {
+  border-radius: 9px;
+}
+
+/* Imágenes */
+.md-typeset img {
+  border-radius: 10px;
+  max-width: 100%;
+}
+
+/* Transiciones */
+a,
+button {
+  transition: all 0.2s ease;
+}
