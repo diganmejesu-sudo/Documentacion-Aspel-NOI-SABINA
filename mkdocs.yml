@@ -1,0 +1,97 @@
+
+site_name: Documentación de Aspel NOI - Sabina Arisbeth
+
+site_description: Manual técnico y funcionamiento del programa Aspel NOI
+site_author: Documentación Aspel NOI
+
+theme:
+  name: material
+  language: es
+
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.action.edit
+
+  palette:
+    - scheme: default
+      primary: deep purple
+      accent: purple
+      toggle:
+        icon: material/weather-night
+        name: Cambiar a modo oscuro
+
+    - scheme: slate
+      primary: deep purple
+      accent: purple
+      toggle:
+        icon: material/weather-sunny
+        name: Cambiar a modo claro
+
+  font:
+    text: Roboto
+    code: Roboto Mono
+
+
+
+
+nav:
+  - Inicio: index.md
+
+  - Fórmulas y Cálculo:
+      - Finiquito: formularios/finiquito.md
+      - Liquidación: formularios/liquidacion.md
+      - Aguinaldo: formularios/aguinaldo.md
+      - PTU: formularios/ptu.md
+      - Fonacot: formularios/fonacot.md
+      - Infonavit: formularios/infonavit.md
+      - Fondo de Ahorro: formularios/fondo-ahorro.md
+      - Préstamos: formularios/prestamos.md
+      - Vacaciones: formularios/vacaciones.md
+      - Prima Vacacional: formularios/prima-vacacional.md
+      - Timbrado CFDI: formularios/timbrado-cfdi.md
+
+  - Incidencias:
+      - Horas Extra: incidencias/horas-extra.md
+      - Horas Triple: incidencias/horas-triple.md
+      - Incapacidad: incidencias/incapacidad.md
+      - Faltas: incidencias/faltas.md
+      - Permiso sin goce de sueldo: incidencias/permiso-sin-goce.md
+      - Permiso con goce de sueldo: incidencias/permiso-con-goce.md
+
+  - Movimientos de Personal:
+      - Altas: movimientos/altas.md
+      - Bajas: movimientos/bajas.md
+      - Modificaciones: movimientos/modificaciones.md
+
+
+
+
+
+extra:
+  generator: false
+
+extra_javascript:
+  - https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-mml-chtml.js
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.arithmatex:
+      generic: true
+  - attr_list
+  - md_in_html
+
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - attr_list
+  - md_in_html
