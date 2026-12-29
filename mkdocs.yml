@@ -37,9 +37,6 @@ theme:
     text: Roboto
     code: Roboto Mono
 
-
-
-
 nav:
   - Inicio: index.md
 
@@ -69,10 +66,6 @@ nav:
       - Bajas: movimientos/bajas.md
       - Modificaciones: movimientos/modificaciones.md
 
-
-
-
-
 extra:
   generator: false
 
@@ -85,13 +78,5 @@ markdown_extensions:
   - pymdownx.superfences
   - pymdownx.arithmatex:
       generic: true
-  - attr_list
-  - md_in_html
-
-
-markdown_extensions:
-  - admonition
-  - pymdownx.details
-  - pymdownx.superfences
   - attr_list
   - md_in_html
