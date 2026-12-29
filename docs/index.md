@@ -1,38 +1,23 @@
 
-# Documentación Aspel NOI
+<div class="noi-hero">
 
-Bienvenido al centro de documentación de Aspel NOI.
+    <div class="noi-label">
+        CENTRO DE DOCUMENTACIÓN TÉCNICA
+    </div>
 
-Esta plataforma reúne información técnica y funcional
-para facilitar la consulta de formularios y procedimientos.
+    <h1 class="noi-title">
+        Documentación<br>
+        personal
+    </h1>
 
----
+    <h2 class="noi-name">
+        Sabina Arisbeth
+    </h2>
 
-## ¿Qué encontrarás aquí?
-
-<div class="grid cards" markdown>
-
--   :material-form-select: **Formularios**
-
-    Documentación de campos, controles y funciones.
-
--   :material-cog: **Procesos**
-
-    Procedimientos y operaciones del sistema.
-
--   :material-image: **Evidencias**
-
-    Capturas de pantalla y ejemplos visuales.
-
--   :material-book-open: **Manuales**
-
-    Guías de consulta y funcionamiento.
+    <p class="noi-description">
+        Centro de documentación técnica y funcional.
+        <br>
+        Información, procedimientos y consultas en un solo lugar.
+    </p>
 
 </div>
-
----
-
-## Objetivo
-
-Centralizar la documentación de Aspel NOI
-en un espacio organizado y fácil de consultar.

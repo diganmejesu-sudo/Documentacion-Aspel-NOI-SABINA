@@ -1,22 +1,14 @@
-
 # Cálculo del finiquito en Aspel NOI
 
 ## 1. Descripción
 
 El finiquito es el pago de las prestaciones y cantidades que un trabajador tiene pendientes al terminar la relación laboral.
 
-Se puede generar por diferentes causas, como:
-
-- Renuncia voluntaria.
-- Terminación de contrato.
-- Separación laboral.
-- Otras causas de terminación de la relación de trabajo.
+Puede generarse por renuncia voluntaria, terminación de contrato u otras causas de terminación.
 
 El cálculo debe considerar las prestaciones devengadas y no pagadas, así como las deducciones legalmente procedentes.
 
 ## 2. Conceptos que integran el finiquito
-
-Los conceptos que pueden formar parte del finiquito son:
 
 - Sueldos pendientes de pago.
 - Aguinaldo proporcional.
@@ -25,13 +17,9 @@ Los conceptos que pueden formar parte del finiquito son:
 - Otras prestaciones devengadas.
 - Prima de antigüedad, cuando legalmente corresponda.
 
-La integración dependerá de las condiciones laborales y de la causa de terminación.
-
 ## 3. Fórmulas matemáticas
 
 ### 3.1 Sueldos pendientes
-
-Se calcula el importe correspondiente a los días trabajados que todavía no han sido pagados.
 
 $$
 S = SD \times DP
@@ -39,9 +27,13 @@ $$
 
 Donde:
 
-- $S$: Sueldos pendientes.
-- $SD$: Salario diario.
-- $DP$: Días pendientes de pago.
+\[
+\begin{aligned}
+S &= \text{Sueldos pendientes}\\
+SD &= \text{Salario diario}\\
+DP &= \text{Días pendientes de pago}
+\end{aligned}
+\]
 
 ### 3.2 Aguinaldo proporcional
 
@@ -51,20 +43,22 @@ $$
 
 Donde:
 
-- $AP$: Aguinaldo proporcional.
-- $SD$: Salario diario.
-- $DA$: Días de aguinaldo anuales.
-- $DT$: Días trabajados durante el año.
+\[
+\begin{aligned}
+AP &= \text{Aguinaldo proporcional}\\
+SD &= \text{Salario diario}\\
+DA &= \text{Días de aguinaldo anuales}\\
+DT &= \text{Días trabajados durante el año}
+\end{aligned}
+\]
 
 ### 3.3 Vacaciones proporcionales
-
-Para calcular los días de vacaciones generados durante el periodo:
 
 $$
 DV = VA \times \frac{DT}{365}
 $$
 
-El importe correspondiente será:
+El importe de vacaciones se determina mediante:
 
 $$
 VP = SD \times DV
@@ -72,13 +66,17 @@ $$
 
 Donde:
 
-- $DV$: Días de vacaciones proporcionales.
-- $VA$: Días de vacaciones correspondientes al año de servicio.
-- $DT$: Días trabajados en el periodo.
-- $VP$: Importe de vacaciones.
-- $SD$: Salario diario.
+\[
+\begin{aligned}
+DV &= \text{Días de vacaciones proporcionales}\\
+VA &= \text{Días de vacaciones correspondientes}\\
+DT &= \text{Días trabajados en el periodo}\\
+VP &= \text{Importe de vacaciones}\\
+SD &= \text{Salario diario}
+\end{aligned}
+\]
 
-A este cálculo deben agregarse, cuando proceda, los días de vacaciones de periodos anteriores que estén pendientes de disfrutar o pagar.
+También deben considerarse los días de vacaciones de periodos anteriores que estén pendientes de disfrutar o pagar.
 
 ### 3.4 Prima vacacional
 
@@ -88,15 +86,19 @@ $$
 
 Donde:
 
-- $PV$: Prima vacacional.
-- $VP$: Importe de vacaciones.
-- $P$: Porcentaje de prima vacacional.
+\[
+\begin{aligned}
+PV &= \text{Prima vacacional}\\
+VP &= \text{Importe de vacaciones}\\
+P &= \text{Porcentaje de prima vacacional}
+\end{aligned}
+$$
 
 El porcentaje mínimo legal es del 25 %.
 
 ### 3.5 Prima de antigüedad
 
-Cuando legalmente corresponda, se calcula considerando doce días de salario por cada año de servicio.
+Cuando legalmente corresponda:
 
 $$
 PA = 12 \times SA \times SDB
@@ -104,17 +106,21 @@ $$
 
 Donde:
 
-- $PA$: Prima de antigüedad.
-- $SA$: Años de servicio.
-- $SDB$: Salario diario base para la prima de antigüedad.
+\[
+\begin{aligned}
+PA &= \text{Prima de antigüedad}\\
+SA &= \text{Años de servicio}\\
+SDB &= \text{Salario diario base}
+\end{aligned}
+$$
 
 El salario base está sujeto a los límites establecidos en los artículos 485 y 486 de la Ley Federal del Trabajo.
 
 ## 4. Ejemplo práctico
 
-Supongamos los siguientes datos:
+Datos:
 
-- Salario diario: $400.00
+- Salario diario: $400.00.
 - Aguinaldo anual: 15 días.
 - Días trabajados durante el año: 180.
 - Días de vacaciones anuales: 12.
@@ -148,11 +154,11 @@ DV = 12 \times \frac{180}{365}
 $$
 
 $$
-DV = 5.9178
+DV = 5.917808
 $$
 
 $$
-VP = 400 \times 5.9178
+VP = 400 \times 5.917808
 $$
 
 $$
@@ -162,7 +168,7 @@ $$
 ### 4.4 Prima vacacional
 
 $$
-PV = 2,367.12 \times 0.25
+PV = 2,367.12 \times \frac{25}{100}
 $$
 
 $$
@@ -183,38 +189,34 @@ $$
 \boxed{F = \$7,917.80}
 $$
 
-Este ejemplo no contempla deducciones, prestaciones adicionales ni vacaciones anteriores pendientes. Es ilustrativo y supone que los 180 días corresponden al periodo aplicable para cada concepto.
+Este ejemplo no contempla deducciones, prestaciones adicionales ni vacaciones anteriores pendientes.
 
 ## 5. Fundamento legal
 
-La Ley Federal del Trabajo establece las disposiciones relacionadas con las prestaciones que deben considerarse al terminar una relación laboral.
+- **Artículo 79:** remuneración proporcional de vacaciones cuando termina la relación laboral.
+- **Artículo 80:** prima vacacional mínima del 25 %.
+- **Artículo 84:** integración del salario.
+- **Artículo 87:** derecho al aguinaldo y pago proporcional.
+- **Artículo 162:** prima de antigüedad.
+- **Artículos 485 y 486:** bases y límites para calcular la prima de antigüedad.
 
-Artículos relevantes:
-
-- Artículo 79: remuneración proporcional de vacaciones cuando termina la relación laboral antes de completar el año.
-- Artículo 80: prima vacacional mínima del 25 %.
-- Artículo 84: integración del salario.
-- Artículo 87: derecho al aguinaldo y pago proporcional.
-- Artículo 162: prima de antigüedad.
-- Artículos 485 y 486: bases y límites para calcular la prima de antigüedad.
-
-La prima de antigüedad por renuncia voluntaria corresponde cuando se cumplen al menos quince años de servicios. En otros supuestos de separación, su procedencia se determina conforme al artículo 162.
+La prima de antigüedad por renuncia voluntaria corresponde cuando se cumplen al menos quince años de servicios. En otros supuestos se debe analizar su procedencia conforme al artículo 162.
 
 ## 6. Procedimiento en Aspel NOI
 
 ### 6.1 Verificación de parámetros
 
-Antes de realizar el cálculo se deben revisar las percepciones y deducciones.
+Antes del cálculo se deben revisar las percepciones y deducciones.
 
 Ingresar al menú:
 
 **Nómina → Percepciones y deducciones.**
 
-Verificar los siguientes conceptos:
+Verificar:
 
 | Concepto | Verificación |
 |---|---|
-| Sueldo | Estatus y configuración fiscal |
+| Sueldo | Configuración y estatus |
 | Aguinaldo | Clave y tratamiento fiscal |
 | Vacaciones | Clave y configuración |
 | Prima vacacional | Clave y tratamiento fiscal |
@@ -222,55 +224,44 @@ Verificar los siguientes conceptos:
 | IMSS | Configuración de deducción |
 | Prima de antigüedad | Configuración cuando corresponda |
 
-Los números de concepto y claves deben comprobarse en el catálogo de la empresa; no deben asumirse como universales.
+Las claves y números de concepto deben comprobarse en el catálogo de la empresa.
 
 ### 6.2 Renuncia voluntaria
 
-Para realizar una renuncia voluntaria:
-
 1. Ingresar al menú de Nómina.
-2. Seleccionar Procesos de nómina.
-3. Elegir Renuncia voluntaria.
-4. Buscar al trabajador correspondiente.
-5. Verificar los datos de identificación y la fecha de baja.
-6. Revisar los conceptos de sueldo, aguinaldo, vacaciones y prima vacacional.
-7. Revisar el sueldo diario y los días correspondientes.
-8. Modificar los días cuando sea necesario, con base en los datos reales.
-9. Verificar la causa de baja.
-10. Revisar los importes calculados.
-11. Aceptar el proceso una vez comprobada la información.
+2. Seleccionar el proceso correspondiente a la baja.
+3. Buscar al trabajador.
+4. Verificar los datos de identificación.
+5. Revisar la fecha de baja.
+6. Comprobar los conceptos de sueldo, aguinaldo, vacaciones y prima vacacional.
+7. Revisar el salario diario y los días correspondientes.
+8. Comprobar los importes calculados.
+9. Validar las deducciones.
+10. Confirmar el proceso.
 
 La prima de antigüedad deberá incluirse cuando se cumplan los requisitos legales.
 
 ### 6.3 Rescisión o separación del trabajador
 
-En el procedimiento mostrado en el video:
+1. Ingresar al proceso correspondiente en Aspel NOI.
+2. Seleccionar al trabajador.
+3. Verificar el tipo de separación.
+4. Revisar la fecha de ingreso y la fecha de baja.
+5. Comprobar la antigüedad.
+6. Revisar los conceptos de finiquito.
+7. Revisar los conceptos de indemnización, cuando procedan.
+8. Comprobar los días y salarios utilizados.
+9. Validar los importes antes de confirmar.
 
-1. Ingresar a Nómina.
-2. Seleccionar Procesos de nómina.
-3. Acceder al proceso de rescisión.
-4. Seleccionar el tipo de contrato correspondiente.
-5. Buscar al trabajador.
-6. Seleccionar los procesos de liquidación e indemnización que correspondan al caso.
-7. Revisar la fecha de ingreso y la fecha de baja.
-8. Verificar la antigüedad y la causa de separación.
-9. Revisar los conceptos de liquidación.
-10. Revisar los conceptos de indemnización, cuando procedan.
-11. Comprobar los días y salarios utilizados.
-12. Aceptar una vez validados los importes.
-
-**Importante:** el finiquito y la indemnización son conceptos diferentes. No se deben generar automáticamente ambos pagos sin analizar la causa de terminación y los derechos aplicables.
+**Importante:** el finiquito y la indemnización son conceptos diferentes. No deben generarse ambos automáticamente sin analizar la causa de terminación.
 
 ## 7. Verificación de resultados
 
-Después de procesar el movimiento:
-
-1. Consultar al trabajador en el módulo de nómina.
-2. Revisar los movimientos generados.
-3. Verificar los importes de las percepciones.
-4. Comprobar las deducciones.
-5. Revisar los días de vacaciones y demás acumulados.
-6. Confirmar que los importes coincidan con los cálculos correspondientes.
+1. Consultar los movimientos del trabajador.
+2. Revisar los importes de las percepciones.
+3. Comprobar las deducciones.
+4. Revisar los días de vacaciones y acumulados.
+5. Confirmar que los importes coincidan con los cálculos.
 
 ## 8. Timbrado del CFDI
 
@@ -290,17 +281,13 @@ Después del timbrado:
 2. Descargar el PDF.
 3. Obtener el archivo XML.
 4. Comprobar los conceptos e importes.
-5. Validar que la información del CFDI coincida con el cálculo realizado.
+5. Validar que la información coincida con el cálculo realizado.
 
 ## 9. Consideraciones importantes
 
 - Mantener actualizados los acumulados de nómina.
-- Verificar los cortes anuales.
-- Comprobar las fechas de ingreso y baja.
+- Verificar las fechas de ingreso y baja.
 - Revisar los días realmente trabajados.
 - No confundir finiquito con liquidación.
-- No utilizar automáticamente los importes de indemnización.
 - Verificar la configuración fiscal antes del timbrado.
-- Comprobar la versión vigente de Aspel NOI y del complemento de nómina.
-
-La documentación describe el procedimiento observado en el material de referencia. Los nombres de menús y configuraciones pueden variar según la versión del sistema.
+- Comprobar la versión vigente de Aspel NOI.
