@@ -15,9 +15,9 @@
     </h2>
 
     <p class="noi-description">
-        Centro de documentación técnica y funcional.
         <br>
-        Información, procedimientos y consultas en un solo lugar.
     </p>
 
 </div>
+
+

@@ -113,7 +113,7 @@ Donde:
 Para llevar el control de las retenciones:
 
 $$
-D_{\text{total}}=\sum_{i=1}^{n}D_i
+D_{\text{total}}=\sum\limits_{i=1}^{n}D_i
 $$
 
 Donde:
@@ -127,7 +127,7 @@ Donde:
 Cuando se dispone de un saldo inicial y de los pagos efectivamente aplicados:
 
 $$
-S_f=S_i-\sum_{i=1}^{n}P_i
+S_f=S_i-\sum\limits_{i=1}^{n}P_i
 $$
 
 Donde:

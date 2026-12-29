@@ -1,0 +1,68 @@
+site_name: Aspel NOI - Sabina Arisbeth
+site_description: Documentación personal de Aspel NOI
+site_author: Sabina Arisbeth
+
+theme:
+  name: material
+  language: es
+
+  features:
+    - navigation.instant
+    - navigation.top
+    - toc.follow
+
+  palette:
+    - scheme: slate
+      primary: deep purple
+      accent: purple
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - footnotes
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.superfences
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+
+nav:
+  - Home: index.md
+
+  - Fórmulas y Cálculos:
+      - Finiquito: formularios/finiquito.md
+      - Liquidación: formularios/liquidacion.md
+      - Aguinaldo: formularios/aguinaldo.md
+      - PTU: formularios/ptu.md
+      - FONACOT: formularios/fonacot.md
+      - INFONAVIT: formularios/infonavit.md
+      - Fondo de Ahorro: formularios/fondo-ahorro.md
+      - Préstamos: formularios/prestamos.md
+      - Vacaciones: formularios/vacaciones.md
+      - Prima Vacacional: formularios/prima-vacacional.md
+      - Timbrado CFDI: formularios/timbrado-cfdi.md
+
+  - Incidencias:
+      - Horas Extra: incidencias/horas-extra.md
+      - Horas Triple: incidencias/horas-triple.md
+      - Incapacidad: incidencias/incapacidad.md
+      - Faltas: incidencias/faltas.md
+      - Permiso sin goce: incidencias/permiso-sin-goce.md
+      - Permiso con goce: incidencias/permiso-con-goce.md
+
+  - Movimiento de Personal:
+      - Altas: movimientos/altas.md
+      - Bajas: movimientos/bajas.md
+      - Modificaciones: movimientos/modificaciones.md
+
+extra_css:
+  - stylesheets/extra.css
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
+copyright: "Documentacion Sabina Arisbeth"

@@ -1,0 +1,218 @@
+
+/* =========================================
+   ASPel NOI — DISEÑO GENERAL
+   Tema oscuro morado
+========================================= */
+
+:root {
+    --noi-background: #141414;
+    --noi-panel: #1c1c1c;
+    --noi-purple: #ad83cc;
+    --noi-purple-light: #cba6e8;
+    --noi-text: #f4f4f4;
+    --noi-muted: #bcbcbc;
+    --noi-border: rgba(173,131,204,.20);
+}
+
+/* Fondo */
+[data-md-color-scheme="slate"] {
+    --md-default-bg-color: var(--noi-background);
+    --md-default-fg-color: var(--noi-text);
+    --md-primary-fg-color: #1c1c1c;
+    --md-accent-fg-color: var(--noi-purple-light);
+}
+
+/* =========================================
+   NAVEGACIÓN
+========================================= */
+
+.md-header {
+    background: #191919;
+    border-bottom: 1px solid var(--noi-border);
+}
+
+.md-tabs {
+    background: #191919;
+}
+
+.md-sidebar--primary {
+    border-right: 1px solid var(--noi-border);
+}
+
+/* Ocultar índice derecho */
+.md-sidebar--secondary {
+    display: none !important;
+}
+
+/* Enlaces */
+.md-nav__link {
+    line-height: 1.5;
+}
+
+.md-nav__link:hover {
+    color: var(--noi-purple-light);
+}
+
+.md-nav__link--active {
+    color: var(--noi-purple-light) !important;
+    font-weight: 600;
+}
+
+/* =========================================
+   CONTENIDO
+========================================= */
+
+.md-content {
+    min-width: 0;
+    max-width: 100%;
+}
+
+.md-content__inner {
+    max-width: 1050px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 24px;
+    padding-right: 24px;
+    box-sizing: border-box;
+}
+
+/* Título principal */
+.md-typeset h1 {
+    color: var(--noi-text);
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 2rem;
+}
+
+/* Secciones */
+.md-typeset h2 {
+    color: var(--noi-text);
+    font-size: 1.45rem;
+    font-weight: 650;
+    margin-top: 2.8rem;
+    margin-bottom: 1.2rem;
+    padding-bottom: .65rem;
+    border-bottom: 1px solid var(--noi-border);
+}
+
+/* Subsecciones */
+.md-typeset h3 {
+    color: var(--noi-purple-light);
+    font-size: 1.12rem;
+    font-weight: 600;
+    margin-top: 2rem;
+    margin-bottom: .8rem;
+}
+
+/* Texto */
+.md-typeset p {
+    color: var(--noi-muted);
+    line-height: 1.8;
+    margin-bottom: 1.1rem;
+}
+
+/* Listas */
+.md-typeset li {
+    color: var(--noi-muted);
+    line-height: 1.75;
+    margin-bottom: .35rem;
+}
+
+/* =========================================
+   TABLAS
+========================================= */
+
+.md-typeset table:not([class]) {
+    display: table;
+    width: 100%;
+    border: 1px solid var(--noi-border);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.md-typeset table:not([class]) th {
+    background: #242024;
+    color: var(--noi-purple-light);
+}
+
+.md-typeset table:not([class]) td {
+    color: var(--noi-muted);
+}
+
+/* =========================================
+   FÓRMULAS LATEX / MATHJAX
+========================================= */
+
+.md-typeset .arithmatex {
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+.md-typeset .arithmatex[display="true"] {
+    display: block;
+    text-align: center;
+    margin: 1.8rem auto;
+    padding: 1rem;
+}
+
+.md-typeset mjx-container {
+    color: var(--noi-text);
+    max-width: 100%;
+}
+
+.md-typeset mjx-container[display="true"] {
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: .5rem 0;
+}
+
+/* =========================================
+   BLOQUES Y ADVERTENCIAS
+========================================= */
+
+.md-typeset .admonition {
+    border-color: var(--noi-purple);
+    background: var(--noi-panel);
+}
+
+.md-typeset blockquote {
+    border-left-color: var(--noi-purple);
+}
+
+/* =========================================
+   PORTADA
+========================================= */
+
+.md-typeset .noi-hero {
+    position: relative;
+    width: 100%;
+    max-width: 850px;
+    min-height: 420px;
+    margin: 40px auto !important;
+    box-sizing: border-box;
+    transform: none !important;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media screen and (max-width: 768px) {
+
+    .md-content__inner {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .md-typeset h1 {
+        font-size: 1.65rem;
+    }
+
+    .md-typeset .noi-hero {
+        min-height: 360px;
+        padding: 30px 20px;
+        margin: 20px auto !important;
+    }
+}
+
