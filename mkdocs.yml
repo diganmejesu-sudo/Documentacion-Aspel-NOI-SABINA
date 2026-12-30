@@ -1,3 +1,4 @@
+
 site_name: Aspel NOI - Sabina Arisbeth
 site_description: Documentación personal de Aspel NOI
 site_author: Sabina Arisbeth
@@ -9,6 +10,7 @@ theme:
   features:
     - navigation.instant
     - navigation.top
+    - navigation.expand
     - toc.follow
 
   palette:
@@ -22,8 +24,10 @@ markdown_extensions:
   - md_in_html
   - tables
   - footnotes
+
   - pymdownx.arithmatex:
       generic: true
+
   - pymdownx.superfences
   - pymdownx.details
   - pymdownx.highlight
@@ -64,4 +68,5 @@ extra_css:
 extra_javascript:
   - javascripts/mathjax.js
   - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-svg.js
+
 copyright: "Documentacion Sabina Arisbeth"

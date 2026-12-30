@@ -1,12 +1,13 @@
 
 /* =====================================================
    ASPEL NOI - SABINA ARISBETH
-   DISEÑO RESPONSIVE PARA ESCRITORIO Y MÓVIL
+   SISTEMA RESPONSIVE
+   ESCRITORIO + TABLET + CELULAR
 ===================================================== */
 
 
 /* =====================================================
-   01. VARIABLES Y COLORES
+   01. PALETA DE COLORES
 ===================================================== */
 
 :root {
@@ -39,7 +40,7 @@ body,
    02. ENCABEZADO
 ===================================================== */
 
-/* En escritorio se conserva el diseño sin encabezado */
+/* Escritorio: sin barra superior */
 @media screen and (min-width: 76.25em) {
     .md-header {
         display: none !important;
@@ -50,9 +51,21 @@ body,
     }
 }
 
+/* Celular: encabezado y botón hamburguesa */
+@media screen and (max-width: 76.1875em) {
+    .md-header {
+        display: block !important;
+        background: #0b111e !important;
+    }
+
+    .md-header__button {
+        color: #c084fc !important;
+    }
+}
+
 
 /* =====================================================
-   03. ESTRUCTURA DE ESCRITORIO
+   03. DISTRIBUCIÓN DE ESCRITORIO
 ===================================================== */
 
 @media screen and (min-width: 76.25em) {
@@ -64,17 +77,15 @@ body,
 
     .md-main__inner {
         display: flex !important;
-
         width: 100% !important;
         max-width: none !important;
-
-        min-height: calc(100vh - 94px);
-
         margin: 0 !important;
         padding: 0 !important;
+        min-height: calc(100vh - 94px);
     }
 
-    /* Barra lateral */
+    /* BARRA LATERAL */
+
     .md-sidebar--primary {
         display: block !important;
 
@@ -84,10 +95,10 @@ body,
 
         flex: 0 0 368px !important;
 
-        height: calc(100vh - 94px);
-
         position: sticky !important;
         top: 0;
+
+        height: 100vh;
 
         box-sizing: border-box;
 
@@ -97,87 +108,80 @@ body,
     }
 
     .md-sidebar--primary .md-sidebar__scrollwrap {
-        padding: 65px 15px 25px !important;
-
         width: 100% !important;
+
+        padding: 30px 15px 25px !important;
 
         box-sizing: border-box;
 
-        overflow-y: auto;
+        overflow-y: auto !important;
     }
 
-    .md-sidebar__inner {
+    .md-sidebar--primary .md-sidebar__inner {
         padding: 0 !important;
     }
 
-    .md-nav__title {
-        display: none !important;
-    }
+    /* CONTENIDO */
 
-    /* Contenido */
     .md-content {
-        flex: 1 1 auto !important;
+        flex: 1 1 0 !important;
 
-        width: auto !important;
+        width: 0 !important;
         min-width: 0 !important;
         max-width: none !important;
     }
 
     .md-content__inner {
-        display: block !important;
-
         width: 100% !important;
         max-width: none !important;
 
-        min-height: calc(100vh - 94px);
+        padding: 40px !important;
 
         margin: 0 !important;
-        padding: 40px !important;
 
         box-sizing: border-box;
     }
 
-    .md-typeset {
-        width: 100% !important;
-        max-width: none !important;
-    }
-
     .md-content article {
-        display: block !important;
-
         width: 100% !important;
         max-width: 1100px !important;
-
         margin: 0 auto !important;
     }
+
 }
 
 
 /* =====================================================
-   04. CATEGORÍAS PRINCIPALES
+   04. DISEÑO DE NAVEGACIÓN
 ===================================================== */
 
+.md-sidebar--primary {
+    background: #0b111e !important;
+}
+
+.md-sidebar--primary .md-nav__title {
+    background: #0b111e !important;
+    color: #c084fc !important;
+}
+
+/* Categorías principales */
+
 .md-nav--primary > .md-nav__list > .md-nav__item {
-    margin: 0 0 9px 0 !important;
+    margin-bottom: 8px !important;
 }
 
 .md-nav--primary > .md-nav__list > .md-nav__item > .md-nav__link {
     display: flex !important;
     align-items: center !important;
 
-    width: 100% !important;
     min-height: 49px !important;
 
     padding: 9px 13px !important;
 
-    box-sizing: border-box;
-
     color: #f4f1fa !important;
 
-    font-size: 17px !important;
-    font-weight: 650 !important;
-
-    letter-spacing: 0 !important;
+    font-size: 16px !important;
+    font-weight: 600 !important;
 
     white-space: normal !important;
 
@@ -186,43 +190,27 @@ body,
     transition: background 0.2s ease;
 }
 
+/* Selección */
 
-/* =====================================================
-   05. ELEMENTO ACTIVO
-===================================================== */
-
-.md-nav--primary > .md-nav__list > .md-nav__item--active > .md-nav__link {
+.md-nav--primary > .md-nav__list >
+.md-nav__item--active > .md-nav__link {
     background: linear-gradient(
         110deg,
-        #7029bd 0%,
-        #873acb 100%
+        #7029bd,
+        #873acb
     ) !important;
 
     color: #ffffff !important;
 
     border: 1px solid #a855f7;
 
-    border-radius: 11px;
-
     font-weight: 700 !important;
 }
 
-
-/* =====================================================
-   06. ICONOS
-===================================================== */
+/* Iconos */
 
 .md-nav__link .md-icon,
 .md-nav__link .twemoji {
-    display: inline-flex !important;
-
-    width: 26px !important;
-    height: 26px !important;
-
-    min-width: 26px !important;
-
-    margin-right: 14px !important;
-
     color: #bd75ff !important;
 }
 
@@ -231,42 +219,80 @@ body,
     color: #ffffff !important;
 }
 
-
-/* =====================================================
-   07. FLECHAS Y SUBCATEGORÍAS
-===================================================== */
-
-.md-nav__icon {
-    color: #f4f1fa !important;
-}
-
-.md-nav__link:hover {
-    background: rgba(168, 85, 247, 0.10) !important;
-}
+/* Subcategorías */
 
 .md-nav .md-nav {
-    padding-left: 22px !important;
+    padding-left: 16px !important;
 }
 
 .md-nav .md-nav .md-nav__link {
     min-height: 35px !important;
 
-    padding: 6px 10px !important;
-
-    font-size: 15px !important;
-    font-weight: 450 !important;
+    padding: 7px 10px !important;
 
     color: #e5e1ed !important;
+
+    font-size: 14px !important;
+    font-weight: 450 !important;
+
+    border-radius: 8px;
 }
 
-.md-nav .md-nav .md-nav__link:hover {
+.md-nav .md-nav .md-nav__link:hover,
+.md-nav__link:hover {
+    background: rgba(168, 85, 247, 0.10) !important;
     color: #c084fc !important;
-    background: transparent !important;
+}
+
+/* Flechas de navegación */
+
+.md-nav__icon {
+    color: #c084fc !important;
 }
 
 
 /* =====================================================
-   08. PORTADA
+   05. CONTENIDO GENERAL
+===================================================== */
+
+.md-typeset {
+    width: 100%;
+    min-width: 0;
+    color: var(--text);
+    overflow-wrap: break-word;
+}
+
+.md-typeset h1 {
+    font-weight: 700;
+}
+
+.md-typeset h2 {
+    font-weight: 650;
+
+    margin-top: 2.8rem;
+
+    padding-bottom: 0.65rem;
+
+    border-bottom: 1px solid rgba(173, 131, 204, 0.20);
+}
+
+.md-typeset h3 {
+    font-weight: 600;
+}
+
+.md-typeset p {
+    line-height: 1.8;
+    margin-bottom: 1.1rem;
+}
+
+.md-typeset li {
+    line-height: 1.75;
+    margin-bottom: 0.35rem;
+}
+
+
+/* =====================================================
+   06. PORTADA
 ===================================================== */
 
 .md-typeset .noi-hero {
@@ -309,11 +335,6 @@ body,
 
     border-radius: 24px;
 }
-
-
-/* =====================================================
-   09. TEXTO DE PORTADA
-===================================================== */
 
 .md-typeset .noi-label {
     color: #c084fc !important;
@@ -360,7 +381,7 @@ body,
 
 
 /* =====================================================
-   10. ARCOS DECORATIVOS
+   07. DECORACIÓN DE PORTADA
 ===================================================== */
 
 .noi-hero::before,
@@ -391,39 +412,7 @@ body,
 
 
 /* =====================================================
-   11. CONTENIDO Y LECTURA
-===================================================== */
-
-.md-typeset {
-    min-width: 0;
-    overflow-wrap: break-word;
-}
-
-.md-typeset h1 {
-    font-weight: 700;
-}
-
-.md-typeset h2 {
-    font-weight: 650;
-
-    padding-bottom: 0.65rem;
-
-    border-bottom: 1px solid rgba(173, 131, 204, 0.20);
-}
-
-.md-typeset p {
-    line-height: 1.8;
-    margin-bottom: 1.1rem;
-}
-
-.md-typeset li {
-    line-height: 1.75;
-    margin-bottom: 0.35rem;
-}
-
-
-/* =====================================================
-   12. FÓRMULAS LATEX
+   08. FÓRMULAS LATEX
 ===================================================== */
 
 .md-typeset .arithmatex {
@@ -446,12 +435,11 @@ body,
 
 
 /* =====================================================
-   13. TABLAS
+   09. TABLAS Y CÓDIGO
 ===================================================== */
 
 .md-typeset__table {
     width: 100%;
-
     overflow-x: auto;
 
     -webkit-overflow-scrolling: touch;
@@ -461,20 +449,10 @@ body,
     max-width: 100%;
 }
 
-
-/* =====================================================
-   14. BLOQUES DE CÓDIGO
-===================================================== */
-
 .md-typeset pre {
     max-width: 100%;
     overflow-x: auto;
 }
-
-
-/* =====================================================
-   15. IMÁGENES
-===================================================== */
 
 .md-typeset img {
     max-width: 100%;
@@ -483,7 +461,7 @@ body,
 
 
 /* =====================================================
-   16. ÍNDICE DERECHO
+   10. ÍNDICE DERECHO
 ===================================================== */
 
 .md-sidebar--secondary {
@@ -492,32 +470,11 @@ body,
 
 
 /* =====================================================
-   17. PIE DE PÁGINA
+   11. TABLET
 ===================================================== */
 
-.md-footer {
-    background: #0b111e !important;
-
-    border-top: 1px solid #383b4d !important;
-}
-
-.md-footer-meta {
-    background: #0b111e !important;
-}
-
-.md-footer-meta__inner {
-    padding: 22px 45px !important;
-
-    color: #eeeaf5 !important;
-}
-
-
-/* =====================================================
-   18. TABLETS Y PANTALLAS MEDIANAS
-   MkDocs controla el menú nativo
-===================================================== */
-
-@media screen and (min-width: 48em) and (max-width: 76.24em) {
+@media screen and (min-width: 48em) and
+(max-width: 76.1875em) {
 
     .md-content__inner {
         padding: 30px !important;
@@ -539,37 +496,31 @@ body,
     .md-typeset .noi-description {
         font-size: 18px !important;
     }
+
 }
 
 
 /* =====================================================
-   19. CELULARES
+   12. CELULAR
 ===================================================== */
 
 @media screen and (max-width: 47.99em) {
 
-    /* Recuperar encabezado y hamburguesa nativos */
+    /* No forzar la posición del menú.
+       MkDocs Material controla el drawer. */
+
     .md-header {
         display: block !important;
 
-        position: sticky;
-
-        top: 0;
+        background: #0b111e !important;
 
         z-index: 10;
-
-        background: #0b111e !important;
     }
 
     .md-header__button {
         color: #c084fc !important;
     }
 
-    /* No modificar el posicionamiento de
-       md-sidebar--primary.
-       MkDocs Material gestiona el drawer. */
-
-    /* Contenido */
     .md-content {
         width: 100% !important;
         max-width: 100% !important;
@@ -585,23 +536,21 @@ body,
 
         min-height: auto !important;
 
-        margin: 0 !important;
-
         padding: 22px 16px 35px !important;
+
+        margin: 0 !important;
 
         box-sizing: border-box;
     }
 
-    .md-content article,
-    .md-typeset {
+    .md-content article {
         width: 100% !important;
         max-width: 100% !important;
-        min-width: 0 !important;
-
-        box-sizing: border-box;
+        margin: 0 auto !important;
     }
 
     /* Títulos */
+
     .md-typeset h1 {
         font-size: 1.65rem !important;
         line-height: 1.3 !important;
@@ -617,16 +566,15 @@ body,
     }
 
     /* Texto */
+
     .md-typeset p,
     .md-typeset li {
         font-size: 0.95rem;
-
         line-height: 1.75 !important;
-
-        overflow-wrap: anywhere;
     }
 
     /* Portada */
+
     .md-typeset .noi-hero {
         width: 100% !important;
         max-width: 100% !important;
@@ -640,43 +588,34 @@ body,
         transform: none !important;
 
         border-radius: 18px !important;
-
-        box-sizing: border-box;
     }
 
     .md-typeset .noi-label {
         font-size: 13px !important;
-
         letter-spacing: 2px !important;
-
         margin-bottom: 20px !important;
     }
 
     .md-typeset .noi-title {
         font-size: clamp(38px, 11vw, 52px) !important;
-
         line-height: 1.1 !important;
-
         overflow-wrap: anywhere;
     }
 
     .md-typeset .noi-name {
         font-size: clamp(30px, 9vw, 43px) !important;
-
         line-height: 1.2 !important;
-
         margin: 12px 0 22px !important;
-
         overflow-wrap: anywhere;
     }
 
     .md-typeset .noi-description {
         font-size: 15px !important;
-
         line-height: 1.7 !important;
     }
 
     /* Fórmulas */
+
     .md-typeset .arithmatex {
         max-width: 100% !important;
 
@@ -692,11 +631,10 @@ body,
     }
 
     /* Tablas */
+
     .md-typeset__table {
         width: 100% !important;
-
         overflow-x: auto !important;
-
         -webkit-overflow-scrolling: touch;
     }
 
@@ -706,18 +644,8 @@ body,
         max-width: none !important;
     }
 
-    /* Código e imágenes */
-    .md-typeset pre {
-        max-width: 100% !important;
-        overflow-x: auto !important;
-    }
+    /* Pie */
 
-    .md-typeset img {
-        max-width: 100% !important;
-        height: auto !important;
-    }
-
-    /* Pie de página */
     .md-footer-meta__inner {
         padding: 18px 16px !important;
     }
@@ -726,7 +654,7 @@ body,
 
 
 /* =====================================================
-   20. TELÉFONOS PEQUEÑOS
+   13. TELÉFONOS PEQUEÑOS
 ===================================================== */
 
 @media screen and (max-width: 380px) {
@@ -737,7 +665,6 @@ body,
 
     .md-typeset .noi-hero {
         min-height: 390px !important;
-
         padding: 28px 12px !important;
     }
 
@@ -753,7 +680,7 @@ body,
 
 
 /* =====================================================
-   21. ACCESIBILIDAD
+   14. ACCESIBILIDAD
 ===================================================== */
 
 @media (prefers-reduced-motion: reduce) {
