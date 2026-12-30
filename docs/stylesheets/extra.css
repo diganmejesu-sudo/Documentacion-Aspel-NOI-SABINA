@@ -529,3 +529,239 @@ body,
     margin-right: auto !important;
     transform: translateY(-35px) !important;
 }
+
+/* =====================================================
+   23. ADAPTACIÓN PROFESIONAL PARA CELULARES
+   ASPEL NOI
+===================================================== */
+
+@media screen and (max-width: 768px) {
+
+    /* Mostrar encabezado y botón del menú */
+    .md-header {
+        display: block !important;
+        position: sticky !important;
+        top: 0;
+        z-index: 100;
+        background: #0b111e !important;
+    }
+
+    .md-container {
+        padding-top: 0 !important;
+    }
+
+    /* Distribución vertical */
+    .md-main__inner {
+        display: block !important;
+        width: 100% !important;
+        min-width: 0 !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    /* Menú lateral móvil */
+    .md-sidebar--primary {
+        position: fixed !important;
+
+        top: 0 !important;
+        left: 0 !important;
+
+        width: 18rem !important;
+        min-width: 0 !important;
+        max-width: 85vw !important;
+
+        height: 100vh !important;
+        height: 100dvh !important;
+
+        flex: none !important;
+
+        z-index: 200;
+
+        background: #0b111e !important;
+
+        border-right: 1px solid #383b4d !important;
+    }
+
+    .md-sidebar__scrollwrap {
+        width: 100% !important;
+        height: 100% !important;
+
+        padding: 65px 12px 25px !important;
+
+        box-sizing: border-box;
+        overflow-y: auto !important;
+    }
+
+    /* Contenido principal */
+    .md-content {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    .md-content__inner {
+        width: 100% !important;
+        max-width: 100% !important;
+
+        min-height: auto !important;
+
+        padding: 22px 16px 35px !important;
+
+        margin: 0 !important;
+        box-sizing: border-box;
+    }
+
+    .md-content article,
+    .md-typeset {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+
+        box-sizing: border-box;
+    }
+
+    /* Títulos */
+    .md-typeset h1 {
+        font-size: 1.65rem !important;
+        line-height: 1.3 !important;
+        overflow-wrap: anywhere;
+    }
+
+    .md-typeset h2 {
+        font-size: 1.35rem !important;
+        line-height: 1.35 !important;
+    }
+
+    .md-typeset h3 {
+        font-size: 1.12rem !important;
+    }
+
+    /* Texto */
+    .md-typeset p,
+    .md-typeset li {
+        font-size: 0.95rem;
+        line-height: 1.75 !important;
+        overflow-wrap: anywhere;
+    }
+
+    /* Portada */
+    .md-typeset .noi-hero {
+        width: 100% !important;
+        max-width: 100% !important;
+
+        min-height: 430px !important;
+
+        padding: 35px 16px !important;
+        margin: 0 auto !important;
+
+        transform: none !important;
+
+        border-radius: 18px !important;
+
+        box-sizing: border-box;
+    }
+
+    .md-typeset .noi-label {
+        font-size: 13px !important;
+        letter-spacing: 2px !important;
+        margin-bottom: 20px !important;
+    }
+
+    .md-typeset .noi-title {
+        font-size: clamp(38px, 11vw, 52px) !important;
+        line-height: 1.1 !important;
+        overflow-wrap: anywhere;
+    }
+
+    .md-typeset .noi-name {
+        font-size: clamp(30px, 9vw, 43px) !important;
+        line-height: 1.2 !important;
+        margin: 12px 0 22px !important;
+        overflow-wrap: anywhere;
+    }
+
+    .md-typeset .noi-description {
+        font-size: 15px !important;
+        line-height: 1.7 !important;
+    }
+
+    /* Fórmulas matemáticas */
+    .md-typeset .arithmatex {
+        max-width: 100% !important;
+        overflow-x: auto !important;
+        overflow-y: hidden !important;
+
+        -webkit-overflow-scrolling: touch;
+
+        box-sizing: border-box;
+    }
+
+    .md-typeset .arithmatex[display="true"] {
+        display: block !important;
+        padding: 12px 5px !important;
+        margin: 20px 0 !important;
+        text-align: center;
+    }
+
+    /* Tablas */
+    .md-typeset__table {
+        width: 100% !important;
+        overflow-x: auto !important;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .md-typeset table {
+        display: table !important;
+        width: max-content !important;
+        min-width: 100% !important;
+        max-width: none !important;
+    }
+
+    /* Código */
+    .md-typeset pre {
+        max-width: 100% !important;
+        overflow-x: auto !important;
+    }
+
+    /* Imágenes */
+    .md-typeset img {
+        max-width: 100% !important;
+        height: auto !important;
+    }
+
+    /* Pie de página */
+    .md-footer-meta__inner {
+        padding: 18px 16px !important;
+    }
+
+    /* Eliminar índice derecho */
+    .md-sidebar--secondary {
+        display: none !important;
+    }
+
+}
+
+/* Teléfonos pequeños */
+@media screen and (max-width: 380px) {
+
+    .md-content__inner {
+        padding: 18px 12px !important;
+    }
+
+    .md-typeset .noi-hero {
+        min-height: 390px !important;
+        padding: 28px 12px !important;
+    }
+
+    .md-typeset .noi-title {
+        font-size: 36px !important;
+    }
+
+    .md-typeset .noi-name {
+        font-size: 29px !important;
+    }
+
+}
