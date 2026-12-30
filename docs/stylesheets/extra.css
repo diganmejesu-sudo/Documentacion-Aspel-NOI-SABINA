@@ -2,7 +2,7 @@
 /* =====================================================
    DOCUMENTACIÓN PERSONAL
    ASPEL NOI - SABINA ARISBETH
-   DISEÑO ORIGINAL
+   DISEÑO RESPONSIVE
 ===================================================== */
 
 
@@ -40,19 +40,19 @@ body,
 
 
 /* =====================================================
-   02. ELIMINAR NAVEGACIÓN SUPERIOR
+   02. NAVEGACIÓN SUPERIOR
 ===================================================== */
 
 .md-header {
+    background: #0b111e !important;
+}
+
+.md-tabs {
     display: none !important;
 }
 
 .md-container {
     padding-top: 0 !important;
-}
-
-.md-tabs {
-    display: none !important;
 }
 
 
@@ -79,11 +79,11 @@ body,
 
 
 /* =====================================================
-   04. BARRA LATERAL ORIGINAL
+   04. BARRA LATERAL ESCRITORIO
 ===================================================== */
 
 .md-sidebar--primary {
-    display: block !important;
+    display: block;
 
     width: 368px !important;
     min-width: 368px !important;
@@ -93,7 +93,7 @@ body,
 
     height: calc(100vh - 94px);
 
-    position: sticky !important;
+    position: sticky;
     top: 0;
 
     box-sizing: border-box;
@@ -148,7 +148,7 @@ body,
 
     letter-spacing: 0 !important;
 
-    white-space: nowrap !important;
+    white-space: normal !important;
 
     border-radius: 11px;
 
@@ -273,7 +273,7 @@ body,
 
 
 /* =====================================================
-   11. PORTADA ORIGINAL - CENTRADA
+   11. PORTADA
 ===================================================== */
 
 .md-typeset .noi-hero {
@@ -434,10 +434,87 @@ body,
 
 
 /* =====================================================
-   18. RESPONSIVE
+   18. DISTRIBUCIÓN DEL CONTENIDO
 ===================================================== */
 
-@media screen and (max-width: 900px) {
+.md-content article {
+    display: block !important;
+
+    width: 100% !important;
+    max-width: 1100px !important;
+
+    margin: 0 auto !important;
+}
+
+
+/* =====================================================
+   19. FÓRMULAS MATEMÁTICAS
+===================================================== */
+
+.md-typeset {
+    min-width: 0;
+    overflow-wrap: break-word;
+}
+
+.md-typeset .arithmatex {
+    max-width: 100%;
+
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+
+.md-typeset .arithmatex[display="true"] {
+    display: block;
+
+    margin: 1.8rem auto;
+    padding: 1rem;
+
+    text-align: center;
+}
+
+
+/* =====================================================
+   20. TABLAS
+===================================================== */
+
+.md-typeset__table {
+    width: 100%;
+    overflow-x: auto;
+
+    -webkit-overflow-scrolling: touch;
+}
+
+.md-typeset table {
+    max-width: 100%;
+}
+
+
+/* =====================================================
+   21. ÍNDICE LATERAL DERECHO
+===================================================== */
+
+.md-sidebar--secondary {
+    display: none !important;
+}
+
+
+/* =====================================================
+   22. CENTRADO DE PORTADA
+===================================================== */
+
+.md-typeset .noi-hero {
+    margin-left: auto !important;
+    margin-right: auto !important;
+
+    transform: translateY(-35px);
+}
+
+
+/* =====================================================
+   23. TABLET
+===================================================== */
+
+@media screen and (min-width: 769px) and (max-width: 900px) {
 
     .md-sidebar--primary {
         width: 280px !important;
@@ -470,80 +547,25 @@ body,
 
 
 /* =====================================================
-   19. DISTRIBUCIÓN DEL CONTENIDO
-===================================================== */
-
-.md-content {
-    flex: 1 1 auto !important;
-    width: auto !important;
-    min-width: 0 !important;
-}
-
-.md-content article {
-    display: block !important;
-    width: 100% !important;
-    max-width: 1100px !important;
-    margin: 0 auto !important;
-}
-
-
-/* =====================================================
-   20. FÓRMULAS Y TABLAS
-===================================================== */
-
-.md-typeset {
-    width: 100%;
-    min-width: 0;
-    overflow-wrap: break-word;
-}
-
-.md-typeset .arithmatex {
-    max-width: 100%;
-    overflow-x: auto;
-    overflow-y: hidden;
-}
-
-.md-typeset table {
-    display: block;
-    max-width: 100%;
-    overflow-x: auto;
-}
-
-
-/* =====================================================
-   21. ÍNDICE LATERAL DERECHO
-===================================================== */
-
-.md-sidebar--secondary {
-    display: none !important;
-}
-
-
-/* =====================================================
-   22. CENTRADO DE PORTADA
-===================================================== */
-
-/* Centrado horizontal, sin desplazamiento lateral */
-.md-typeset .noi-hero {
-    margin-left: auto !important;
-    margin-right: auto !important;
-    transform: translateY(-35px) !important;
-}
-
-/* =====================================================
-   23. ADAPTACIÓN PROFESIONAL PARA CELULARES
-   ASPEL NOI
+   24. CELULARES
 ===================================================== */
 
 @media screen and (max-width: 768px) {
 
-    /* Mostrar encabezado y botón del menú */
+    /* Encabezado móvil y botón hamburguesa */
     .md-header {
         display: block !important;
+
         position: sticky !important;
+
         top: 0;
         z-index: 100;
+
         background: #0b111e !important;
+    }
+
+    .md-header__button {
+        color: #c084fc !important;
     }
 
     .md-container {
@@ -553,46 +575,43 @@ body,
     /* Distribución vertical */
     .md-main__inner {
         display: block !important;
+
         width: 100% !important;
         min-width: 0 !important;
+
         margin: 0 !important;
         padding: 0 !important;
     }
 
-    /* Menú lateral móvil */
+    /* Menú: no imponer transform ni visibility.
+       MkDocs Material controla su apertura y cierre. */
     .md-sidebar--primary {
-        position: fixed !important;
-
-        top: 0 !important;
-        left: 0 !important;
-
         width: 18rem !important;
         min-width: 0 !important;
         max-width: 85vw !important;
 
-        height: 100vh !important;
-        height: 100dvh !important;
-
         flex: none !important;
 
-        z-index: 200;
+        height: 100vh !important;
+        height: 100dvh !important;
 
         background: #0b111e !important;
 
         border-right: 1px solid #383b4d !important;
     }
 
-    .md-sidebar__scrollwrap {
+    .md-sidebar--primary .md-sidebar__scrollwrap {
         width: 100% !important;
         height: 100% !important;
 
         padding: 65px 12px 25px !important;
 
         box-sizing: border-box;
+
         overflow-y: auto !important;
     }
 
-    /* Contenido principal */
+    /* Contenido */
     .md-content {
         width: 100% !important;
         max-width: 100% !important;
@@ -611,6 +630,7 @@ body,
         padding: 22px 16px 35px !important;
 
         margin: 0 !important;
+
         box-sizing: border-box;
     }
 
@@ -627,6 +647,7 @@ body,
     .md-typeset h1 {
         font-size: 1.65rem !important;
         line-height: 1.3 !important;
+
         overflow-wrap: anywhere;
     }
 
@@ -643,7 +664,9 @@ body,
     .md-typeset p,
     .md-typeset li {
         font-size: 0.95rem;
+
         line-height: 1.75 !important;
+
         overflow-wrap: anywhere;
     }
 
@@ -655,6 +678,7 @@ body,
         min-height: 430px !important;
 
         padding: 35px 16px !important;
+
         margin: 0 auto !important;
 
         transform: none !important;
@@ -666,31 +690,40 @@ body,
 
     .md-typeset .noi-label {
         font-size: 13px !important;
+
         letter-spacing: 2px !important;
+
         margin-bottom: 20px !important;
     }
 
     .md-typeset .noi-title {
         font-size: clamp(38px, 11vw, 52px) !important;
+
         line-height: 1.1 !important;
+
         overflow-wrap: anywhere;
     }
 
     .md-typeset .noi-name {
         font-size: clamp(30px, 9vw, 43px) !important;
+
         line-height: 1.2 !important;
+
         margin: 12px 0 22px !important;
+
         overflow-wrap: anywhere;
     }
 
     .md-typeset .noi-description {
         font-size: 15px !important;
+
         line-height: 1.7 !important;
     }
 
-    /* Fórmulas matemáticas */
+    /* Fórmulas LaTeX */
     .md-typeset .arithmatex {
         max-width: 100% !important;
+
         overflow-x: auto !important;
         overflow-y: hidden !important;
 
@@ -701,34 +734,43 @@ body,
 
     .md-typeset .arithmatex[display="true"] {
         display: block !important;
+
         padding: 12px 5px !important;
+
         margin: 20px 0 !important;
+
         text-align: center;
     }
 
     /* Tablas */
     .md-typeset__table {
         width: 100% !important;
+
         overflow-x: auto !important;
+
         -webkit-overflow-scrolling: touch;
     }
 
     .md-typeset table {
         display: table !important;
+
         width: max-content !important;
         min-width: 100% !important;
+
         max-width: none !important;
     }
 
     /* Código */
     .md-typeset pre {
         max-width: 100% !important;
+
         overflow-x: auto !important;
     }
 
     /* Imágenes */
     .md-typeset img {
         max-width: 100% !important;
+
         height: auto !important;
     }
 
@@ -737,45 +779,52 @@ body,
         padding: 18px 16px !important;
     }
 
-    /* Eliminar índice derecho */
+    /* Ocultar índice derecho */
     .md-sidebar--secondary {
         display: none !important;
     }
 
 }
 
-/* Menú lateral móvil: apertura y cierre */
-.md-sidebar--primary {
-    position: fixed !important;
 
-    top: 0 !important;
-    left: 0 !important;
+/* =====================================================
+   25. TELÉFONOS PEQUEÑOS
+===================================================== */
 
-    width: 18rem !important;
-    min-width: 0 !important;
-    max-width: 85vw !important;
+@media screen and (max-width: 380px) {
 
-    height: 100vh !important;
-    height: 100dvh !important;
+    .md-content__inner {
+        padding: 18px 12px !important;
+    }
 
-    flex: none !important;
+    .md-typeset .noi-hero {
+        min-height: 390px !important;
 
-    z-index: 200;
+        padding: 28px 12px !important;
+    }
 
-    background: #0b111e !important;
-    border-right: 1px solid #383b4d !important;
+    .md-typeset .noi-title {
+        font-size: 36px !important;
+    }
 
-    /* Cerrado por defecto */
-    transform: translateX(-100%) !important;
-    visibility: hidden !important;
+    .md-typeset .noi-name {
+        font-size: 29px !important;
+    }
 
-    transition:
-        transform 0.25s ease,
-        visibility 0.25s ease !important;
 }
 
-/* Abrir cuando se pulsa el botón del menú */
-#__drawer:checked ~ .md-container .md-sidebar--primary {
-    transform: translateX(0) !important;
-    visibility: visible !important;
+
+/* =====================================================
+   26. ACCESIBILIDAD Y MOVIMIENTO
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+
 }
