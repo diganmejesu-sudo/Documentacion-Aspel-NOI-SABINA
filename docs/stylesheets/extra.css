@@ -744,24 +744,38 @@ body,
 
 }
 
-/* Teléfonos pequeños */
-@media screen and (max-width: 380px) {
+/* Menú lateral móvil: apertura y cierre */
+.md-sidebar--primary {
+    position: fixed !important;
 
-    .md-content__inner {
-        padding: 18px 12px !important;
-    }
+    top: 0 !important;
+    left: 0 !important;
 
-    .md-typeset .noi-hero {
-        min-height: 390px !important;
-        padding: 28px 12px !important;
-    }
+    width: 18rem !important;
+    min-width: 0 !important;
+    max-width: 85vw !important;
 
-    .md-typeset .noi-title {
-        font-size: 36px !important;
-    }
+    height: 100vh !important;
+    height: 100dvh !important;
 
-    .md-typeset .noi-name {
-        font-size: 29px !important;
-    }
+    flex: none !important;
 
+    z-index: 200;
+
+    background: #0b111e !important;
+    border-right: 1px solid #383b4d !important;
+
+    /* Cerrado por defecto */
+    transform: translateX(-100%) !important;
+    visibility: hidden !important;
+
+    transition:
+        transform 0.25s ease,
+        visibility 0.25s ease !important;
+}
+
+/* Abrir cuando se pulsa el botón del menú */
+#__drawer:checked ~ .md-container .md-sidebar--primary {
+    transform: translateX(0) !important;
+    visibility: visible !important;
 }
